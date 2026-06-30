@@ -1,0 +1,6 @@
+{
+  "name": "绵绵丰",
+  "description": "基于光谱分析的棉花养分（氮、磷、钾）监测工具，连接蓝牙光谱仪获取实时反射率并计算养分含量。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
